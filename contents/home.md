@@ -1,17 +1,16 @@
 
 
-[![senli1073](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/senli1073)
+[![ZhisongLi](https://github.com/zhisongli)](https://github.com/zhisongli)
 
-He is currently a Fellow in the Department of Earth and Planetary Sciences (EPS) at Harvard University.
+Dr. Zhisong Li works on hydrodynamics and water waves.
 
 #### Contact
 
-Email: senli[at]fas.harvard.edu
+Email: lizhisongsjtu[at]163.com
 
 #### Education
-M.E., Computer Science and Technology, China University of Mining and Technology, 2022—2025.\
-B.E., Data Science and Big Data Technology, China University of Mining and Technology, 2018—2022.
-
+Ph.D., Mechanics, Shanghai Jiao Tong University, 2016-2021
+Postdoc, Shanghai Jiao Tong University, 2021-2023
 #### Research Interests
-Deep Learning, Artificial Intelligence Seismology, Mine Microseismic.
+Hydrodynamics, Surface and Internal Water Waves
 
